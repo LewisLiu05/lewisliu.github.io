@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="刘炯 (Lewis Liu) — 个人简历与作品集 | Personal Resume & Portfolio">
+    <meta name="author" content="Lewis Liu">
+    <title>Lewis Liu | 刘炯 — Personal Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">Lewis Liu</a>
+            <div class="nav-links">
+                <a href="#about" data-i18n-nav="about">关于</a>
+                <a href="#education" data-i18n-nav="education">教育背景</a>
+                <a href="#experience" data-i18n-nav="experience">实习经历</a>
+                <a href="#projects" data-i18n-nav="projects">项目经历</a>
+                <a href="#skills" data-i18n-nav="skills">技能</a>
+            </div>
+            <div class="nav-actions">
+                <button id="lang-toggle" class="lang-btn" title="Switch Language">
+                    <span class="lang-zh active">中</span>
+                    <span class="lang-divider">/</span>
+                    <span class="lang-en">EN</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-avatar">
+                <div class="avatar-placeholder">
+                    <span>LL</span>
+                </div>
+            </div>
+            <h1 class="hero-name">Lewis Liu <span class="hero-name-cn">刘炯</span></h1>
+            <p class="hero-subtitle" data-i18n="hero-subtitle">
+                香港中文大学（深圳）· 金融工程（量化金融方向）
+            </p>
+            <div class="hero-contact">
+                <a href="mailto:liujiong2005@outlook.com" class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>liujiong2005@outlook.com</span>
+                </a>
+                <a href="tel:+8613963670696" class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+86 13963670696</span>
+                </a>
+                <span class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span data-i18n="hero-location">深圳，中国</span>
+                </span>
+            </div>
+            <div class="hero-social">
+                <a href="https://github.com/" target="_blank" class="social-link" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/" target="_blank" class="social-link" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="mailto:liujiong2005@outlook.com" class="social-link" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+            <a href="#about" class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about-title">关于我</h2>
+            <div class="about-content">
+                <p data-i18n="about-text">
+                    我是刘炯（Lewis Liu），目前就读于香港中文大学（深圳），主修金融工程（量化金融方向）。
+                    我对量化金融、数据分析和投资管理充满热情，致力于将编程技能与金融理论相结合，
+                    探索数据驱动的投资决策方法。在校期间，我积极参与课程项目、商赛和实习，
+                    积累了丰富的实践经验。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="education-title">教育背景</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2024.09 – 至今</span>
+                            <span class="timeline-badge" data-i18n="edu-badge">在读</span>
+                        </div>
+                        <h3 data-i18n="edu-school">香港中文大学（深圳）</h3>
+                        <p class="timeline-sub" data-i18n="edu-major">金融工程（量化金融方向）· 本科</p>
+                        <div class="timeline-details">
+                            <p><strong data-i18n="edu-courses-label">主修课程：</strong><span data-i18n="edu-courses">投资分析与组合管理、计量经济学、计算机理论（Python）、计算机实验（Python）、财务管理、微观经济学、宏观经济学、会计学引论、金融学基础、常微分方程、概率论与数理统计、离散数学、学术英语</span></p>
+                            <p><strong data-i18n="edu-honor-label">所获荣誉：</strong><span data-i18n="edu-honor">特别奖助金（学勤入学奖学金，3万元/年）</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2025.06 – 2025.07</span>
+                        </div>
+                        <h3 data-i18n="edu-nus">新加坡国立大学 (NUS)</h3>
+                        <p class="timeline-sub" data-i18n="edu-nus-program">FASStrack Asia 2025 · 访问学生</p>
+                        <div class="timeline-details">
+                            <p><span data-i18n="edu-nus-desc">修读《环球视角下的华人经济史》，通过案例研究与实地田野调查方法，深入了解新加坡华人对当地经济活动的影响。结课论文获A等级。</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="experience-title">实习经历</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2026.06 – 2026.09</span>
+                        </div>
+                        <h3 data-i18n="exp2-company">兴业金融租赁有限责任公司（北京）</h3>
+                        <p class="timeline-sub" data-i18n="exp2-role">营销管理部 · 实习生</p>
+                        <ul class="timeline-list">
+                            <li data-i18n="exp2-desc1">同业数据分析：采用Excel对同业投放情况进行透视分析与数值比较；自主开发同业分析报告智能分析程序并接入大模型API，可对已有的xlsx文件进行自动可视化分析并产出报告，将报告产出时间缩短至数分钟</li>
+                            <li data-i18n="exp2-desc2">行业研究报告：对各租赁行业历史与近期租赁事件在同业竞争与同业投放上进行统计描述，结合前台业务部门反馈，撰写行业投放需求与可行性报告</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">2025.07 – 2025.08</span>
+                        </div>
+                        <h3 data-i18n="exp1-company">滨州农商银行总行（滨州）</h3>
+                        <p class="timeline-sub" data-i18n="exp1-role">营业部 · 实习生</p>
+                        <ul class="timeline-list">
+                            <li data-i18n="exp1-desc1">数据跟踪与分析：整理每日柜面与非柜面营业数据，使用Excel对工作日各时段客户流量与交易金额进行分析，优化高峰时期人员配置；与贷款客户经理合作，通过对近期贷款客户的特征分析，进一步确定目标客户人群，实现精准营销</li>
+                            <li data-i18n="exp1-desc2">营销与宣传：陪同部门主管走访对公客户，为不同企业提供改进建议书；在周年庆营销活动中承担海报设计、舞台设计与布置、奖品采购等职能，促成活动完满成功</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="projects-title">项目与竞赛经历</h2>
+
+            <!-- Course Projects -->
+            <h3 class="subsection-title" data-i18n="projects-course">课程项目</h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="card-body">
+                        <div class="card-date">2026.03</div>
+                        <h4 data-i18n="proj1-title">中国股票市场当前泡沫的实证分析</h4>
+                        <p class="card-sub" data-i18n="proj1-type">个人项目</p>
+                        <p data-i18n="proj1-desc">将当前我国市场表现与2015年泡沫及2021年泡沫相比较，使用Stata实现对期末期初交易量比、上证指数变化、融资融券余额比率、新发行股票型基金规模、CSI 300 ERP、代表股股价变化等核心指标的定量对比，绘制时间序列趋势图，证明当前泡沫的存在并对泡沫所处位置进行分析。</p>
+                        <div class="card-tags">
+                            <span>Stata</span><span>定量分析</span><span>时间序列</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-calculator"></i></div>
+                    <div class="card-body">
+                        <div class="card-date">2026.04</div>
+                        <h4 data-i18n="proj2-title">中国主板市场近六年的CAPM实证检验</h4>
+                        <p class="card-sub" data-i18n="proj2-type">个人项目</p>
+                        <p data-i18n="proj2-desc">采用Fama-MacBeth方法使用Stata进行分析：将样本分为两段，前半段用于估计个股Beta（OLS回归）并构建组合，后半段用于计算组合的平均超额收益并进行横截面回归。绘制组合周超额收益率与Beta的散点图并添加CAPM理论线，判断Alpha套利机会，检验CAPM在中国主板市场的适用性。</p>
+                        <div class="card-tags">
+                            <span>Stata</span><span>Fama-MacBeth</span><span>CAPM</span><span>回归分析</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-store"></i></div>
+                    <div class="card-body">
+                        <div class="card-date">2025.03 – 2025.04</div>
+                        <h4 data-i18n="proj3-title">校园新餐饮店铺开设可行性报告</h4>
+                        <p class="card-sub" data-i18n="proj3-type">项目组长</p>
+                        <p data-i18n="proj3-desc">设计调查问卷调研目标人群预期消费频次与客单价；对近年学生人数变化进行回归分析以预测未来需求增长；使用假设数据计算NPV、WACC、IRR等核心指标并进行稳健性分析；从市场风险、行业风险、经营风险三个维度分析实施可行性。</p>
+                        <div class="card-tags">
+                            <span>NPV</span><span>IRR</span><span>WACC</span><span>回归分析</span><span>风险分析</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Competition -->
+            <h3 class="subsection-title" data-i18n="projects-competition">商赛经历</h3>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="card-body">
+                        <div class="card-date">2026.04 – 2026.05</div>
+                        <h4 data-i18n="comp1-title">CGMA商业精英国际挑战赛</h4>
+                        <p class="card-sub" data-i18n="comp1-role">组员</p>
+                        <p data-i18n="comp1-desc">对目标企业财报数据进行计算加工并与相似企业数据进行对比，归纳目标企业的经营特点，为其他成员的论述提供底层数据支持；与其他成员合作完成项目设计，负责项目PPT与底稿的校对审核工作，保障项目成果的可信度。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills-title">技能与证书</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-language"></i> <span data-i18n="skill-lang">语言能力</span></h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">中文 · 普通话</span>
+                            <span class="skill-level" data-i18n="skill-native">母语</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">English</span>
+                            <span class="skill-level" data-i18n="skill-fluent">流利</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">中文 · 粤语</span>
+                            <span class="skill-level" data-i18n="skill-basic">基础</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">日本語</span>
+                            <span class="skill-level" data-i18n="skill-basic">基础</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> <span data-i18n="skill-tech">专业技能</span></h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <span class="skill-detail">Pandas / Numpy</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Stata</span>
+                            <span class="skill-detail" data-i18n="skill-stata">计量经济分析</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Excel</span>
+                            <span class="skill-detail">Pivot Table / VLOOKUP</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">PowerPoint</span>
+                            <span class="skill-detail" data-i18n="skill-ppt">演示设计与制作</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-certificate"></i> <span data-i18n="skill-cert">证书</span></h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name" data-i18n="cert-name">基金从业资格证书</span>
+                            <span class="skill-detail">AMAC</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Lewis Liu — 刘炯. <span data-i18n="footer-rights">All rights reserved.</span></p>
+                <p class="footer-built" data-i18n="footer-built">Built with ❤️ and hosted on GitHub Pages</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
